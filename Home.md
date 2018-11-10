@@ -1,5 +1,7 @@
 Welcome to the consume-more-stuff wiki!
+
 Create a React App to display, and later sell, bobble heads.
+
 Start by creating a react project.
 
     1. in github.com fork project from https://github.com/devleague/consume-more-stuff
