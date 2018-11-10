@@ -16,3 +16,5 @@ Start by creating a react project.
         b. create docker-compose .yml files
         c. create .dockerignore file
         d. create .env file and include ".env" in both .dockerignore & .gitignore
+        e. create knexfile.js, server.js, knex.js, migrations, models, & seeds
+        f. create components
