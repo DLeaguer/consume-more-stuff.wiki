@@ -18,6 +18,7 @@ Start by creating a react project.
         f. create components
 
 Naturalization chart
+
 https://github.com/DLeaguer/consume-more-stuff/issues/1
 
 
