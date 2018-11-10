@@ -1,0 +1,12 @@
+Welcome to the consume-more-stuff wiki!
+Create a React App to display, and later sell, bobble heads.
+Start by creating a react project.
+
+    1. in github.com fork project from https://github.com/devleague/consume-more-stuff
+    2. in the terminal
+        a. git clone project
+        b. cd to the project folder and git checkout -b development
+        c. install *`sudo npm install -g create-react-app`*
+        d. create app with *`create-react-app .`* (the dot at the end tells the terminal to install here instead of creating another folder to install into)
+    3. in the package.json, install dependencies with *`--save`*.  ex. npm install express --save.  It will install & save the package, so it won't have to be downloaded again on a later rebuild.  
+    4. 
